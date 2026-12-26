@@ -1,0 +1,24 @@
+# Configuración local del dispositivo (usar config.txt.example como plantilla)
+config.txt
+
+# Python y entornos virtuales
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secretos y temporales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
