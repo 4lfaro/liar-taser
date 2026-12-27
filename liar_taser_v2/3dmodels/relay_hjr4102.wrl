@@ -1,0 +1,74 @@
+#VRML V2.0 utf8
+# Parametric CNC 3D Models for Liar Taser v2
+Transform {
+  translation 1.50000 -2.50000 2.28346
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.080 0.360 0.720 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 4.09449 6.10236 4.48819 }
+    }
+  ]
+}
+Transform {
+  translation 1.50000 -2.50000 4.54724
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.900 0.920 0.960 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 3.38583 5.11811 0.07874 }
+    }
+  ]
+}
+Transform {
+  translation 0.00000 0.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}
+Transform {
+  translation 3.00000 0.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}
+Transform {
+  translation 0.00000 -4.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}
+Transform {
+  translation 3.00000 -4.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}
+Transform {
+  translation 0.00000 -5.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}
+Transform {
+  translation 3.00000 -5.00000 -0.62992
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.820 0.800 0.700 specularColor 0.25 0.25 0.25 shininess 0.35 } }
+      geometry Box { size 0.23622 0.23622 1.25984 }
+    }
+  ]
+}

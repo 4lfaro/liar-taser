@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LiarTaser_CNC_Custom")(type "KiCad")(uri "${KIPRJMOD}/footprints/LiarTaser_CNC_Custom.pretty")(options "")(descr "Custom CNC Footprints for Liar Taser v2 Carvera Air"))
+)

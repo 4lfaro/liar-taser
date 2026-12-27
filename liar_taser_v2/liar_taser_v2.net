@@ -1,0 +1,1197 @@
+(export 
+  (version "D")
+  (design
+    (source "liar_taser_v2_carvera_gen.py")
+    (date "12/26/2026 08:14 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../liar_taser_v2_carvera_gen.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "C1")
+      (value "100uF_16V")
+      (description "Polarized capacitor")
+      (footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm")
+      (fields
+        (field
+          (name "Description") "Polarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "TE7sdIyaRE")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:345"))
+      (libsource
+        (lib "Device")
+        (part "C_Polarized"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "59df8caa-de11-5191-8959-35c41198d3f7"))
+    (comp
+      (ref "C2")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "e6Rkx7hxSG")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:349"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "da605f61-af9f-5adc-b822-5d03b8367617"))
+    (comp
+      (ref "C3")
+      (value "22uF_16V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pR5H2ImPmb")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:353"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "1bbf4020-430f-516a-9415-a879d5fac003"))
+    (comp
+      (ref "C4")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pDVUWG9zNv")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:357"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "33960532-8af1-5391-bdd3-c26363225c51"))
+    (comp
+      (ref "C5")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Pq7qcbhsbo")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:361"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "046d51fd-8bc4-5817-b3cf-59b23ddfd0b2"))
+    (comp
+      (ref "C6")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rvN4YCbKpb")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:374"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "840667a4-1689-5ad4-a566-87e74a7f2481"))
+    (comp
+      (ref "D1")
+      (value "SS14")
+      (description "Schottky diode")
+      (footprint "Diode_SMD:D_SMA_Handsoldering")
+      (fields
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA_Handsoldering")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "bZllcsMDbh")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:404"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5579181d-5cdf-565d-947c-e36d6b097708"))
+    (comp
+      (ref "D2")
+      (value "SS14")
+      (description "Schottky diode")
+      (footprint "Diode_SMD:D_SMA_Handsoldering")
+      (fields
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA_Handsoldering")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "F2jBitklU4")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:341"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2c25c313-9ba7-59f7-8bca-7c32c4557d10"))
+    (comp
+      (ref "D3")
+      (value "RED_SHOT")
+      (description "Light emitting diode")
+      (footprint "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Light emitting diode")
+        (field
+          (name "Footprint") "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "AP9o0CVX1r")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:412"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4960cef0-a056-5e98-b76f-aa5a23e4b3ff"))
+    (comp
+      (ref "H1")
+      (value "M2_NPTH")
+      (description "Mounting Hole without connection")
+      (footprint "LiarTaser_CNC_Custom:MountingHole_2.0mm_M2_CNC")
+      (fields
+        (field
+          (name "Description") "Mounting Hole without connection")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:MountingHole_2.0mm_M2_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "DKMtO1hvHz")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:457"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "cfc26ea3-a839-57ca-8121-730d73ca06d5"))
+    (comp
+      (ref "H2")
+      (value "M2_NPTH")
+      (description "Mounting Hole without connection")
+      (footprint "LiarTaser_CNC_Custom:MountingHole_2.0mm_M2_CNC")
+      (fields
+        (field
+          (name "Description") "Mounting Hole without connection")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:MountingHole_2.0mm_M2_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "CxHiekNwwe")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:457"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7cb75196-1ae5-5cd8-a1b3-1859138a509c"))
+    (comp
+      (ref "J_BTNS")
+      (value "BTNS_3X")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "LDaEulKPD0")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:436"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "731dc39b-193c-5011-ac2a-6b4db57b614b"))
+    (comp
+      (ref "J_OLED")
+      (value "OLED_I2C")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hrZ8lvSxt0")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:430"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "346286b3-a78c-5e3c-9ff3-ae5ea0c382d5"))
+    (comp
+      (ref "J_PWR")
+      (value "5V_GND_BATSENSE")
+      (description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "sIXCeF9UOX")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:335"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x03"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "44f374f8-56be-531f-8ab3-88a1b2eccd60"))
+    (comp
+      (ref "J_RELAY")
+      (value "COM_NO_NC")
+      (description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "LiarTaser_CNC_Custom:RelayOut_1x03_P5.08mm_CNC")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:RelayOut_1x03_P5.08mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7sWMAPTwj0")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:424"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x03"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "abb8395f-f843-56c0-8c3e-46ea4ac862ce"))
+    (comp
+      (ref "K1")
+      (value "HK4100F_5V")
+      (description "TIANBO HJR-4102-L, Single Pole Relay, 5mm Pitch, 3A")
+      (footprint "Relay_THT:Relay_SPDT_HJR-4102")
+      (fields
+        (field
+          (name "Description") "TIANBO HJR-4102-L, Single Pole Relay, 5mm Pitch, 3A")
+        (field
+          (name "Footprint") "Relay_THT:Relay_SPDT_HJR-4102")
+        (field
+          (name "Datasheet") "https://cdn-reichelt.de/documents/datenblatt/C300/DS_HJR4102E.pdf")
+        (field
+          (name "SKiDL Tag") "8aWHpXgysM")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:417"))
+      (libsource
+        (lib "Relay")
+        (part "TIANBO-HJR-4102-L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a1affde4-fa94-5f03-8d22-0dbb3a1074fc"))
+    (comp
+      (ref "Q1")
+      (value "AO3400A")
+      (description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+      (footprint "Package_TO_SOT_SMD:SOT-23_Handsoldering")
+      (fields
+        (field
+          (name "Description") "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23_Handsoldering")
+        (field
+          (name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+        (field
+          (name "SKiDL Tag") "Ej0A9lB3dk")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:395"))
+      (libsource
+        (lib "Transistor_FET")
+        (part "AO3400A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d59c7e7c-836b-5e61-8011-8f920d1cf1f0"))
+    (comp
+      (ref "R1")
+      (value "20k_1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "RcarghprmO")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:366"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "3bd87871-f5e1-58f2-85f4-11ce4c20d8c6"))
+    (comp
+      (ref "R2")
+      (value "51k_1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "zvI6xJAfAJ")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:370"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "1193a0ed-1872-555e-b35a-da7c1b45ff3f"))
+    (comp
+      (ref "R3")
+      (value "220R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "4EYtKEJwua")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:383"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7baf2137-6741-5679-b0fe-719aee909c77"))
+    (comp
+      (ref "R4")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5pHZeISGho")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:391"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f52cb698-cdd5-53e8-808e-00bf4dd17124"))
+    (comp
+      (ref "R5")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "txEnF8mndf")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:408"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ea517b58-2b16-5554-8b8f-888b50de061f"))
+    (comp
+      (ref "R6")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ACp16XZOdh")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:400"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8a7da3af-c296-51a1-a0e1-4b51b77742ad"))
+    (comp
+      (ref "R7")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Ao0ROgnn9g")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:387"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "193a439f-5fa6-502e-b03f-2ce48876bb83"))
+    (comp
+      (ref "R8")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "En2FeOgEOR")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:378"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "19fe4df2-4bff-5e35-b374-be8633e06bad"))
+    (comp
+      (ref "TP1")
+      (value "TP_GND")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "K6BUEq0smC")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8eff2a3e-6acb-5956-a3ef-91949f8cb60e"))
+    (comp
+      (ref "TP2")
+      (value "TP_5V")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ts6QtpnZKR")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "22d81ea7-f0a0-5010-8f59-8b3cd81ff698"))
+    (comp
+      (ref "TP3")
+      (value "TP_VSYS")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ioktAY0vGR")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c764c163-9358-5a6f-bdf2-68f05b41454f"))
+    (comp
+      (ref "TP4")
+      (value "TP_3V3")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "XFYho6m9U6")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f0e4ad19-fdbc-52f4-9abc-386880903bdd"))
+    (comp
+      (ref "TP5")
+      (value "TP_GP18")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "d6Fk35WIhz")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8200000c-4f2d-5660-b0d7-e73b85bca671"))
+    (comp
+      (ref "TP6")
+      (value "TP_GP28")
+      (description "test point")
+      (footprint "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:TestPoint_Pad_1.5x1.5mm_CNC")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "mnTQ2x3Ssu")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:452"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "79a6d2e6-43d0-5b56-9aa0-8401d71a5cf2"))
+    (comp
+      (ref "U1")
+      (value "RaspberryPi_Pico")
+      (description "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2")
+      (footprint "LiarTaser_CNC_Custom:RaspberryPi_Pico_Partial16_CNC")
+      (fields
+        (field
+          (name "Description") "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2")
+        (field
+          (name "Footprint") "LiarTaser_CNC_Custom:RaspberryPi_Pico_Partial16_CNC")
+        (field
+          (name "Datasheet") "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
+        (field
+          (name "SKiDL Tag") "8v9FJEHm8o")
+        (field
+          (name "SKiDL Line") "liar_taser_v2_carvera_gen.py:312"))
+      (libsource
+        (lib "MCU_Module")
+        (part "RaspberryPi_Pico"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d8712038-fdef-552d-b71f-2be0c05bfc90")))
+  (nets
+    (net
+      (code 1)
+      (name "+3V3")
+      (class "Default")
+      (node
+        (ref "C5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_OLED")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "36")
+        (pintype "POWER-OUT")))
+    (net
+      (code 2)
+      (name "+5V_IN")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PWR")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 3)
+      (name "BAT_ADC")
+      (class "Default")
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "34")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 4)
+      (name "BAT_ADC_PRE")
+      (class "Default")
+      (node
+        (ref "C6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 5)
+      (name "BAT_SENSE")
+      (class "Default")
+      (node
+        (ref "J_PWR")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 6)
+      (name "BTN_LIAR")
+      (class "Default")
+      (node
+        (ref "J_BTNS")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "19")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 7)
+      (name "BTN_PASS")
+      (class "Default")
+      (node
+        (ref "J_BTNS")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "20")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 8)
+      (name "BTN_TRIG")
+      (class "Default")
+      (node
+        (ref "J_BTNS")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "17")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 9)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_BTNS")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_OLED")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PWR")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "18")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "23")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "3")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U1")
+        (pin "38")
+        (pintype "PASSIVE")))
+    (net
+      (code 10)
+      (name "I2C0_SCL")
+      (class "Default")
+      (node
+        (ref "J_OLED")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "22")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 11)
+      (name "I2C0_SDA")
+      (class "Default")
+      (node
+        (ref "J_OLED")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "21")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 12)
+      (name "LED_SHOT_A")
+      (class "Default")
+      (node
+        (ref "D3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 13)
+      (name "RELAY_COIL_DRV")
+      (class "Default")
+      (node
+        (ref "D1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 14)
+      (name "RELAY_COIL_N")
+      (class "Default")
+      (node
+        (ref "K1")
+        (pin "8")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 15)
+      (name "RELAY_COM")
+      (class "Default")
+      (node
+        (ref "J_RELAY")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "12")
+        (pintype "PASSIVE")))
+    (net
+      (code 16)
+      (name "RELAY_CTRL")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "24")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 17)
+      (name "RELAY_GATE")
+      (class "Default")
+      (node
+        (ref "Q1")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "R4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 18)
+      (name "RELAY_GATE_B")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 19)
+      (name "RELAY_NC")
+      (class "Default")
+      (node
+        (ref "J_RELAY")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 20)
+      (name "RELAY_NO")
+      (class "Default")
+      (node
+        (ref "J_RELAY")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 21)
+      (name "VSYS")
+      (class "Default")
+      (node
+        (ref "C3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "39")
+        (pintype "POWER-IN")))))

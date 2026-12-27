@@ -1,8 +1,11 @@
 import ast
+import csv
+import json
 import unittest
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+PCB_DIR = ROOT_DIR / "liar_taser_v2"
 
 EXPECTED_PBMS = [
     "crown.pbm",
@@ -18,7 +21,7 @@ EXPECTED_PBMS = [
 
 
 class TestLiarTaserArtifacts(unittest.TestCase):
-    """Pruebas de integridad para el firmware MicroPython, sprites PBM y documentación."""
+    """Pruebas de integridad para el firmware MicroPython, sprites PBM y PCB v2.0."""
 
     def test_required_files_exist(self):
         expected = [
@@ -65,10 +68,51 @@ class TestLiarTaserArtifacts(unittest.TestCase):
         val = int((ROOT_DIR / "config.txt.example").read_text(encoding="utf-8").strip())
         self.assertGreater(val, 0)
 
-    def test_no_secret_files_present(self):
+    def test_pcb_v2_kicad_and_manufacturing_artifacts(self):
+        expected_pcb = [
+            PCB_DIR / "liar_taser_v2.kicad_pro",
+            PCB_DIR / "liar_taser_v2.kicad_sch",
+            PCB_DIR / "liar_taser_v2.kicad_pcb",
+            PCB_DIR / "liar_taser_v2.net",
+            PCB_DIR / "liar_taser_v2_connections.md",
+            PCB_DIR / "fp-lib-table",
+            PCB_DIR / "manufacturing" / "pos_all.csv",
+            PCB_DIR / "manufacturing" / "liar_taser_v2.dsn",
+            PCB_DIR / "manufacturing" / "gerbers" / "liar_taser_v2-B_Cu.gbl",
+            PCB_DIR / "manufacturing" / "gerbers" / "liar_taser_v2-F_Cu.gtl",
+            PCB_DIR / "manufacturing" / "gerbers" / "liar_taser_v2-F_Silkscreen.gto",
+            PCB_DIR / "manufacturing" / "gerbers" / "liar_taser_v2-Edge_Cuts.gm1",
+            PCB_DIR / "manufacturing" / "gerbers" / "liar_taser_v2.drl",
+            PCB_DIR / "previews" / "liar_taser_v2_3d_iso_top.png",
+            PCB_DIR / "previews" / "liar_taser_v2_3d_iso_bottom.png",
+            PCB_DIR / "previews" / "liar_taser_v2_cnc_cam_map.png",
+            PCB_DIR / "previews" / "liar_taser_v2_schematic.pdf",
+            PCB_DIR / "previews" / "liar_taser_v2.step",
+        ]
+        for path in expected_pcb:
+            with self.subTest(file=str(path.relative_to(ROOT_DIR))):
+                self.assertTrue(path.is_file(), f"Falta archivo de PCB v2.0: {path}")
+                self.assertGreater(path.stat().st_size, 0, f"Archivo vacío: {path}")
+
+        pro_data = json.loads((PCB_DIR / "liar_taser_v2.kicad_pro").read_text(encoding="utf-8"))
+        self.assertEqual(pro_data["meta"]["filename"], "liar_taser_v2.kicad_pro")
+
+        drc_data = json.loads((PCB_DIR / "logs" / "drc_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(drc_data["violations"], [], "El reporte DRC contiene violaciones")
+        self.assertEqual(drc_data["unconnected_items"], [], "El reporte DRC contiene redes sin conectar")
+
+        with (PCB_DIR / "manufacturing" / "pos_all.csv").open(encoding="utf-8", newline="") as handle:
+            refs = {row["Ref"] for row in csv.DictReader(handle)}
+        required_refs = {"U1", "K1", "Q1", "D1", "D2", "D3", "C1", "R1", "R2", "J_PWR", "J_OLED", "J_BTNS", "J_RELAY"}
+        self.assertTrue(required_refs.issubset(refs), f"Faltan referencias en pos_all.csv: {required_refs - refs}")
+
+    def test_no_secret_files_or_local_paths_present(self):
         for name in (".env", ".env.local", "secrets.py"):
             with self.subTest(file=name):
                 self.assertFalse((ROOT_DIR / name).exists())
+
+        dsn_first_line = (PCB_DIR / "manufacturing" / "liar_taser_v2.dsn").read_text(encoding="utf-8").splitlines()[0]
+        self.assertNotIn("/home/", dsn_first_line)
 
 
 if __name__ == "__main__":
